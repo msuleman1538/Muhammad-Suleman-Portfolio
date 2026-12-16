@@ -1,83 +1,121 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Muhammad Suleman Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammad Suleman | Portfolio</title>
+<meta name="description" content="Portfolio of Muhammad Suleman, Computer Engineering student at the Institute of Space Technology, Islamabad.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23ffb84d'/><text x='16' y='23' font-size='18' font-family='Arial' font-weight='bold' text-anchor='middle' fill='%230a0f24'>S</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+<input type="checkbox" id="theme" class="toggle" aria-label="Switch light or dark theme">
+<div class="progress"></div>
+<div class="stars" aria-hidden="true"></div>
 
-    <!-- Profile Picture -->
-    <img src="myphoto.jpeg" alt="My Profile Picture" class="profile">
+<nav class="nav">
+  <input type="checkbox" id="menu" class="toggle" aria-label="Open menu">
+  <a href="#home" class="logo">MS<span>.</span></a>
+  <ul class="links" id="links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="actions">
+    <label for="theme" title="Switch theme"><i class="fas fa-circle-half-stroke"></i></label>
+    <label for="menu" title="Menu"><i class="fas fa-bars"></i></label>
+  </div>
+</nav>
 
+<header class="hero wrap" id="home">
+  <div class="hero-text">
+    <p class="kicker">BS Computer Engineering, Institute of Space Technology</p>
     <h1>Muhammad Suleman</h1>
-    <h3>Computer Engineering Student</h3>
-    <p>Institute of Space Technology, Islamabad</p>
+    <h2 class="typed" aria-label="Computer Engineering Student, C++ Programmer, Web Development Learner, Arduino Builder"><span style="--n:28;--i:0">Computer Engineering Student</span><span style="--n:14;--i:1">C++ Programmer</span><span style="--n:23;--i:2">Web Development Learner</span><span style="--n:15;--i:3">Arduino Builder</span></h2>
+    <p class="lead">I study computer engineering in Islamabad and learn by building: C++ programs, small websites and an Arduino humanoid robot.</p>
+    <div class="btns">
+      <a href="#projects" class="btn primary">View my projects</a>
+      <a href="#contact" class="btn ghost">Get in touch</a>
+    </div>
+  </div>
+  <div class="orbit">
+    <div class="ph">MS</div>
+    <img src="myphoto.jpeg" alt="Muhammad Suleman" onerror="this.style.display='none'">
+    <div class="sat"></div>
+  </div>
+</header>
 
-    <hr>
+<section class="wrap facts" aria-label="Quick facts">
+  <div><dt>Studying</dt><dd>BS Computer Engineering</dd></div>
+  <div><dt>University</dt><dd>IST, Islamabad</dd></div>
+  <div><dt>Languages</dt><dd>English, Urdu, Saraiki</dd></div>
+  <div><dt>Building</dt><dd>Arduino humanoid</dd></div>
+</section>
 
-    <h2>About Me</h2>
-    <p>
-        My name is Muhammad Suleman.
-        I am a Computer Engineering student at IST.
-        I am interested in computers, programming and technology.
-    </p>
+<section class="wrap section" id="about">
+  <h2>About me</h2>
+  <div class="two">
+    <p>I am Muhammad Suleman, a Computer Engineering student at the Institute of Space Technology (IST) in Islamabad. Computers, programming and technology are what I enjoy most.</p>
+    <p>Outside the classroom I write C++ programs, practise web development and work on hardware projects. I also love my culture and have performed the Saraiki Jhumar at IST.</p>
+  </div>
+</section>
 
-    <hr>
+<section class="wrap section" id="education">
+  <h2>Education</h2>
+  <ol class="path">
+    <li><h3>Matric</h3><p>Rashid Minhas College</p></li>
+    <li><h3>FSc</h3><p>Rashid Minhas College</p></li>
+    <li class="now"><h3>BS Computer Engineering</h3><p>Institute of Space Technology, Islamabad</p><b>Current</b></li>
+  </ol>
+</section>
 
-    <h2>Educational Background</h2>
-    <ul>
-        <li>Matric - Rashid Minhas College</li>
-        <li>FSc - Rashid Minhas College</li>
-        <li>BS Computer Engineering - IST Islamabad</li>
-    </ul>
+<section class="wrap section" id="skills">
+  <h2>Skills and interests</h2>
+  <div class="skills">
+    <div><h3><i class="fas fa-code"></i> Programming</h3><span>C++</span></div>
+    <div><h3><i class="fas fa-globe"></i> Web</h3><span>HTML</span><span>CSS</span><span>Web Development</span></div>
+    <div><h3><i class="fas fa-brain"></i> Other</h3><span>Artificial Intelligence</span><span>Microsoft Word</span></div>
+  </div>
+</section>
 
-    <hr>
+<section class="wrap section" id="projects">
+  <h2>Projects and achievements</h2>
+  <div class="projects">
+    <article><i class="fas fa-terminal"></i><div><h3>C++ programs</h3><p>Programs written while learning the fundamentals of C++.</p></div><span class="tag">C++</span></article>
+    <article><i class="fas fa-memory"></i><div><h3>Pointer programming</h3><p>Practice programs on pointers and memory in C++.</p></div><span class="tag">C++</span></article>
+    <article><i class="fas fa-robot"></i><div><h3>Arduino humanoid</h3><p>A humanoid robot built on Arduino.</p></div><span class="tag live">In progress</span></article>
+    <article><i class="fas fa-music"></i><div><h3>Saraiki Jhumar at IST</h3><p>Performed the traditional Saraiki Jhumar at the university.</p></div><span class="tag">Culture</span></article>
+  </div>
+</section>
 
-    <h2>Skills and Interests</h2>
-    <ul>
-        <li>C++ Programming</li>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>Microsoft Word</li>
-        <li>Web Development</li>
-        <li>Artificial Intelligence</li>
-    </ul>
+<section class="wrap section" id="workshops">
+  <h2>Workshops</h2>
+  <p class="note">I want to attend technical workshops and seminars to improve my knowledge and skills.</p>
+  <!-- Add the workshops you attend here, one <li> each:
+  <ul class="plain"><li>Workshop name, organiser, year</li></ul> -->
+</section>
 
-    <hr>
+<section class="wrap section" id="contact">
+  <h2>Contact</h2>
+  <div class="contact">
+    <a href="mailto:msuleman1538@gmail.com"><i class="fas fa-envelope"></i><span>Email</span>msuleman1538@gmail.com</a>
+    <a href="https://wa.me/923223553186" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i><span>WhatsApp</span>0322 3553186</a>
+    <a href="https://github.com/msuleman1538" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i><span>GitHub</span>github.com/msuleman1538</a>
+    <a href="https://www.linkedin.com/in/muhammad-suleman-548a75435" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i><span>LinkedIn</span>Muhammad Suleman</a>
+    <div><i class="fas fa-location-dot"></i><span>Location</span>Islamabad, Pakistan</div>
+    <div><i class="fas fa-graduation-cap"></i><span>University</span>Institute of Space Technology</div>
+  </div>
+  <a class="btn primary" href="mailto:msuleman1538@gmail.com?subject=Portfolio%20message">Send me an email</a>
+</section>
 
-    <h2>Projects and Achievements</h2>
-    <ul>
-        <li>C++ Programming Programs</li>
-        <li>Pointer Programming</li>
-        <li>Arduino Humanoid Project (In Progress)</li>
-        <li>Saraiki Jhumar Performance at IST</li>
-    </ul>
-
-    <hr>
-
-    <h2>Workshops</h2>
-    <p>
-        I am interested in attending technical workshops
-        and seminars to improve my knowledge and skills.
-    </p>
-    <p>Add your attended workshops here.</p>
-
-    <hr>
-
-    <h2>Contact Information</h2>
-    <p>Name: Muhammad Suleman</p>
-    <p>University: Institute of Space Technology</p>
-    <p>Department: Computer Engineering</p>
-    <p>Email: msuleman1538@gmail.com</p>
-    <p>Location: Islamabad, Pakistan</p>
-
-    <hr>
-
-    <footer>
-        <p>Copyright 2026 - Muhammad Suleman</p>
-    </footer>
-
+<a href="#home" class="to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+<footer><p>Copyright 2026 Muhammad Suleman. Designed and built by me.</p></footer>
 </body>
 </html>
+
